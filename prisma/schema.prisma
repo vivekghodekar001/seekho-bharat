@@ -1,65 +1,80 @@
-generator client { provider = "prisma-client-js" }
-datasource db { provider = "postgresql"; url = env("DATABASE_URL") }
+generator client {
+  provider = "prisma-client-js"
+}
 
-enum Role { STUDENT ADMIN }
-enum OrderStatus { CREATED PAID FAILED }
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  STUDENT
+  ADMIN
+}
+
+enum OrderStatus {
+  CREATED
+  PAID
+  FAILED
+}
 
 model User {
-  id String @id @default(cuid())
-  email String @unique
-  name String
+  id           String       @id @default(cuid())
+  email        String       @unique
+  name         String
   passwordHash String?
-  googleId String? @unique
-  role Role @default(STUDENT)
-  createdAt DateTime @default(now())
-  orders Order[]
-  enrollments Enrollment[]
+  googleId     String?      @unique
+  role         Role         @default(STUDENT)
+  createdAt    DateTime     @default(now())
+  orders       Order[]
+  enrollments  Enrollment[]
 }
 
 model Course {
-  id String @id @default(cuid())
-  slug String @unique
-  title String
-  category String
-  level String
-  summary String
-  track String
-  regularFee Int
-  launchFee Int
-  published Boolean @default(true)
-  modules Json
-  capstones Json
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
-  orders Order[]
+  id          String       @id @default(cuid())
+  slug        String       @unique
+  title       String
+  category    String
+  level       String
+  summary     String
+  track       String
+  regularFee  Int
+  launchFee   Int
+  published   Boolean      @default(true)
+  modules     Json
+  capstones   Json
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  orders      Order[]
   enrollments Enrollment[]
 }
 
 model Order {
-  id String @id @default(cuid())
-  userId String
-  courseId String
-  amount Int
-  currency String @default("INR")
-  status OrderStatus @default(CREATED)
-  razorpayOrderId String? @unique
-  razorpayPaymentId String? @unique
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
-  user User @relation(fields: [userId], references: [id])
-  course Course @relation(fields: [courseId], references: [id])
-  enrollment Enrollment?
+  id                String      @id @default(cuid())
+  userId            String
+  courseId          String
+  amount            Int
+  currency          String      @default("INR")
+  status            OrderStatus @default(CREATED)
+  razorpayOrderId   String?     @unique
+  razorpayPaymentId String?     @unique
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
+  user              User        @relation(fields: [userId], references: [id])
+  course            Course      @relation(fields: [courseId], references: [id])
+  enrollment        Enrollment?
 }
 
 model Enrollment {
-  id String @id @default(cuid())
-  userId String
-  courseId String
-  orderId String @unique
-  progress Int @default(0)
+  id        String   @id @default(cuid())
+  userId    String
+  courseId  String
+  orderId   String   @unique
+  progress  Int      @default(0)
   createdAt DateTime @default(now())
-  user User @relation(fields: [userId], references: [id])
-  course Course @relation(fields: [courseId], references: [id])
-  order Order @relation(fields: [orderId], references: [id])
+  user      User     @relation(fields: [userId], references: [id])
+  course    Course   @relation(fields: [courseId], references: [id])
+  order     Order    @relation(fields: [orderId], references: [id])
+
   @@unique([userId, courseId])
 }
