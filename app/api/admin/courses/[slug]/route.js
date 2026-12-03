@@ -1,0 +1,3 @@
+import { NextResponse } from 'next/server'; import { z } from 'zod'; import { requireAdmin } from '../../../../../lib/auth'; import { prisma } from '../../../../../lib/prisma';
+const schema=z.object({launchFee:z.number().int().min(499).max(100000),published:z.boolean()});
+export async function PATCH(req,{params}){ const admin=await requireAdmin(); if(!admin) return NextResponse.json({error:'Admin login required.'},{status:403}); const body=schema.safeParse(await req.json()); if(!body.success) return NextResponse.json({error:'Fee must be between ₹499 and ₹1,00,000.'},{status:400}); const course=await prisma.course.update({where:{slug:params.slug},data:body.data}); return NextResponse.json({ok:true,course}); }
