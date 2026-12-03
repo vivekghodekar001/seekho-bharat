@@ -1,0 +1,908 @@
+[
+  {
+    "id": 1,
+    "slug": "data-science-bootcamp",
+    "title": "Data Science Bootcamp",
+    "track": "Python-first technical training • Beginner-friendly foundations",
+    "modules": [
+      {
+        "title": "Module 1: Introduction to Data Science",
+        "topics": "AI, ML, DL and GenAI  •  data science ecosystem  •  project life cycle  •  careers"
+      },
+      {
+        "title": "Module 2: Python Programming",
+        "topics": "environments  •  variables and operators  •  collections  •  loops and functions  •  OOP  •  exceptions  •  files and packages"
+      },
+      {
+        "title": "Module 3: Mathematics and Statistics",
+        "topics": "NumPy linear algebra  •  probability distributions  •  descriptive and inferential statistics  •  SciPy hypothesis testing  •  calculus and optimization"
+      },
+      {
+        "title": "Module 4: Data Manipulation",
+        "topics": "NumPy  •  Pandas  •  cleaning and missing values  •  outliers  •  feature engineering  •  EDA"
+      },
+      {
+        "title": "Module 5: Visualization",
+        "topics": "Matplotlib  •  Seaborn  •  Plotly  •  storytelling  •  Streamlit dashboards"
+      },
+      {
+        "title": "Module 6: SQL and Databases",
+        "topics": "SQL queries  •  joins and subqueries  •  window functions  •  SQLite and PostgreSQL  •  SQLAlchemy"
+      },
+      {
+        "title": "Module 7: Machine Learning",
+        "topics": "regression  •  classification  •  clustering  •  ensembles  •  evaluation  •  tuning"
+      },
+      {
+        "title": "Module 8: Deep Learning",
+        "topics": "ANN  •  backpropagation  •  activation and loss  •  CNN  •  RNN and LSTM  •  TensorFlow and PyTorch"
+      },
+      {
+        "title": "Module 9: NLP",
+        "topics": "preprocessing  •  tokenization  •  stemming and lemmatization  •  Bag of Words  •  TF-IDF  •  embeddings  •  sentiment analysis"
+      },
+      {
+        "title": "Module 10: Generative AI",
+        "topics": "LLM APIs  •  prompting  •  LangChain  •  vector databases  •  RAG"
+      },
+      {
+        "title": "Module 11: Agentic AI",
+        "topics": "tool calling  •  memory  •  LangGraph  •  automation agents"
+      },
+      {
+        "title": "Module 12: Deployment and MLOps",
+        "topics": "Git  •  FastAPI  •  Streamlit  •  Docker  •  MLflow  •  cloud deployment  •  monitoring"
+      }
+    ],
+    "capstones": [
+      "Customer churn prediction",
+      "e-commerce recommendation",
+      "sales forecasting",
+      "fraud detection",
+      "AI data analysis assistant",
+      "deployed end-to-end data science application"
+    ],
+    "regularFee": 24999,
+    "launchFee": 19999,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Beginner-friendly foundations"
+  },
+  {
+    "id": 2,
+    "slug": "full-stack-ai-engineering",
+    "title": "Full Stack AI Engineering",
+    "track": "Python-first technical training • Beginner-friendly foundations",
+    "modules": [
+      {
+        "title": "Module 1: Python Engineering",
+        "topics": "core and advanced Python  •  OOP  •  decorators and generators  •  concurrency  •  async  •  data structures"
+      },
+      {
+        "title": "Module 2: Frontend",
+        "topics": "Streamlit  •  Gradio  •  Dash  •  NiceGUI  •  HTML, CSS and JavaScript basics"
+      },
+      {
+        "title": "Module 3: Backend",
+        "topics": "Flask  •  Django  •  FastAPI  •  REST  •  Pydantic  •  authentication  •  WebSockets  •  Pytest"
+      },
+      {
+        "title": "Module 4: Databases",
+        "topics": "SQLite  •  PostgreSQL  •  MongoDB  •  Redis  •  SQLAlchemy  •  vector databases"
+      },
+      {
+        "title": "Module 5: Data Engineering",
+        "topics": "Pandas  •  ETL  •  Airflow  •  PySpark  •  API ingestion  •  automated pipelines"
+      },
+      {
+        "title": "Module 6: ML Engineering",
+        "topics": "preprocessing  •  feature engineering  •  supervised and unsupervised models  •  ensembles  •  pipelines  •  serialization"
+      },
+      {
+        "title": "Module 7: DL Engineering",
+        "topics": "TensorFlow  •  PyTorch  •  CNN and RNN  •  CV  •  NLP  •  transfer learning  •  transformers"
+      },
+      {
+        "title": "Module 8: GenAI Engineering",
+        "topics": "LLM APIs  •  Hugging Face  •  Ollama  •  LangChain  •  structured outputs  •  multimodal AI  •  fine-tuning"
+      },
+      {
+        "title": "Module 9: Advanced RAG",
+        "topics": "document processing  •  chunking  •  embeddings  •  hybrid search  •  reranking  •  Graph RAG  •  evaluation"
+      },
+      {
+        "title": "Module 10: Agentic AI",
+        "topics": "tool calling  •  LangGraph  •  CrewAI  •  Agents SDK  •  multi-agent systems  •  MCP  •  A2A"
+      },
+      {
+        "title": "Module 11: Cloud and DevOps",
+        "topics": "Linux  •  Git  •  Docker  •  Kubernetes  •  GitHub Actions  •  CI/CD  •  AWS, Azure and GCP"
+      },
+      {
+        "title": "Module 12: MLOps and LLMOps",
+        "topics": "MLflow  •  DVC  •  LangSmith  •  versioning  •  evaluation  •  monitoring  •  cost and latency"
+      },
+      {
+        "title": "Module 13: AI Security",
+        "topics": "API security  •  secrets  •  prompt injection defenses  •  guardrails  •  access control"
+      },
+      {
+        "title": "Module 14: Production Development",
+        "topics": "architecture  •  testing  •  scalability  •  multi-user applications  •  payment integration basics  •  documentation"
+      }
+    ],
+    "capstones": [
+      "AI SaaS platform",
+      "intelligent document processing",
+      "enterprise knowledge assistant",
+      "recruitment support platform",
+      "multimodal customer support",
+      "multi-agent automation platform"
+    ],
+    "regularFee": 34999,
+    "launchFee": 27999,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Beginner-friendly foundations"
+  },
+  {
+    "id": 3,
+    "slug": "data-analytics-using-python",
+    "title": "Data Analytics Using Python",
+    "track": "Python-first technical training • Beginner-friendly foundations",
+    "modules": [
+      {
+        "title": "Module 1: Analytics Fundamentals",
+        "topics": "analytics types  •  life cycle  •  BI  •  KPIs"
+      },
+      {
+        "title": "Module 2: Python",
+        "topics": "collections  •  loops  •  functions  •  files  •  Jupyter"
+      },
+      {
+        "title": "Module 3: Data Manipulation",
+        "topics": "NumPy  •  Pandas  •  cleaning  •  grouping  •  merging  •  transformation  •  EDA"
+      },
+      {
+        "title": "Module 4: Excel Automation",
+        "topics": "OpenPyXL  •  XlsxWriter  •  automated reports  •  formatting"
+      },
+      {
+        "title": "Module 5: SQL",
+        "topics": "queries  •  joins  •  CTEs  •  window functions  •  Python connectivity"
+      },
+      {
+        "title": "Module 6: Statistics",
+        "topics": "probability  •  hypothesis testing  •  correlation  •  regression  •  SciPy  •  Statsmodels"
+      },
+      {
+        "title": "Module 7: Visualization",
+        "topics": "Matplotlib  •  Seaborn  •  Plotly  •  storytelling"
+      },
+      {
+        "title": "Module 8: Dashboards",
+        "topics": "Streamlit  •  Dash  •  filters  •  KPI cards  •  deployment"
+      },
+      {
+        "title": "Module 9: Business Intelligence",
+        "topics": "Power BI  •  Python integration  •  data modeling  •  DAX"
+      },
+      {
+        "title": "Module 10: AI Analytics",
+        "topics": "LLM APIs  •  natural language to SQL  •  automated insights and reports"
+      }
+    ],
+    "capstones": [
+      "Retail dashboard",
+      "HR analytics",
+      "e-commerce analytics",
+      "financial dashboard",
+      "AI CSV analyzer",
+      "automated reporting"
+    ],
+    "regularFee": 11999,
+    "launchFee": 8999,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Beginner-friendly foundations"
+  },
+  {
+    "id": 4,
+    "slug": "machine-learning-using-python",
+    "title": "Machine Learning Using Python",
+    "track": "Python-first technical training • Python/ML foundations recommended",
+    "modules": [
+      {
+        "title": "Module 1: Foundations",
+        "topics": "Python revision  •  NumPy  •  Pandas  •  linear algebra  •  probability  •  optimization"
+      },
+      {
+        "title": "Module 2: ML Fundamentals",
+        "topics": "learning types  •  life cycle  •  train-validation-test splits  •  bias and variance  •  overfitting"
+      },
+      {
+        "title": "Module 3: Preprocessing",
+        "topics": "missing values  •  outliers  •  encoding  •  scaling  •  feature selection  •  SMOTE  •  pipelines"
+      },
+      {
+        "title": "Module 4: Regression",
+        "topics": "linear  •  polynomial  •  Ridge  •  Lasso  •  Elastic Net  •  SVR"
+      },
+      {
+        "title": "Module 5: Classification",
+        "topics": "logistic regression  •  KNN  •  Naive Bayes  •  decision trees  •  SVM"
+      },
+      {
+        "title": "Module 6: Ensembles",
+        "topics": "bagging  •  Random Forest  •  AdaBoost  •  gradient boosting  •  XGBoost  •  LightGBM  •  CatBoost"
+      },
+      {
+        "title": "Module 7: Unsupervised Learning",
+        "topics": "K-Means  •  hierarchical clustering  •  DBSCAN  •  PCA  •  Isolation Forest"
+      },
+      {
+        "title": "Module 8: Advanced ML",
+        "topics": "recommendations  •  time series  •  semi-supervised learning  •  reinforcement learning basics"
+      },
+      {
+        "title": "Module 9: Evaluation",
+        "topics": "metrics  •  confusion matrix  •  ROC-AUC  •  cross-validation  •  GridSearchCV  •  Optuna  •  SHAP and LIME"
+      },
+      {
+        "title": "Module 10: Deployment",
+        "topics": "Joblib  •  Streamlit  •  FastAPI  •  Docker  •  monitoring"
+      }
+    ],
+    "capstones": [
+      "House price prediction",
+      "loan default prediction",
+      "customer segmentation",
+      "churn prediction",
+      "recommendation engine",
+      "predictive maintenance"
+    ],
+    "regularFee": 8999,
+    "launchFee": 6999,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Python/ML foundations recommended"
+  },
+  {
+    "id": 5,
+    "slug": "deep-learning-using-python",
+    "title": "Deep Learning Using Python",
+    "track": "Python-first technical training • Python/ML foundations recommended",
+    "modules": [
+      {
+        "title": "Module 1: Neural Networks",
+        "topics": "perceptron  •  MLP  •  NumPy implementation  •  forward and backward propagation"
+      },
+      {
+        "title": "Module 2: Optimization",
+        "topics": "activations  •  losses  •  SGD  •  Adam  •  RMSprop  •  initialization  •  regularization  •  batch normalization"
+      },
+      {
+        "title": "Module 3: Frameworks",
+        "topics": "TensorFlow  •  Keras Sequential and Functional APIs  •  PyTorch  •  autodiff  •  custom loops  •  GPU training"
+      },
+      {
+        "title": "Module 4: Computer Vision",
+        "topics": "OpenCV  •  Pillow  •  image preprocessing  •  augmentation  •  Albumentations"
+      },
+      {
+        "title": "Module 5: CNN",
+        "topics": "convolution  •  pooling  •  padding  •  stride  •  LeNet  •  AlexNet  •  VGG  •  ResNet  •  EfficientNet  •  transfer learning"
+      },
+      {
+        "title": "Module 6: Advanced CV",
+        "topics": "YOLO  •  Faster R-CNN  •  DETR  •  segmentation  •  tracking  •  pose estimation"
+      },
+      {
+        "title": "Module 7: Sequential Models",
+        "topics": "RNN  •  LSTM  •  GRU  •  bidirectional networks  •  sequence-to-sequence"
+      },
+      {
+        "title": "Module 8: Transformers",
+        "topics": "attention  •  self-attention  •  multi-head attention  •  positional encoding  •  encoder-decoder  •  ViT"
+      },
+      {
+        "title": "Module 9: Generative Models",
+        "topics": "autoencoders  •  VAE  •  GAN  •  diffusion"
+      },
+      {
+        "title": "Module 10: Deployment",
+        "topics": "quantization  •  pruning  •  ONNX  •  TensorRT  •  FastAPI  •  inference"
+      }
+    ],
+    "capstones": [
+      "Object detection",
+      "industrial defect detection",
+      "activity recognition",
+      "medical image classification prototype",
+      "consented face recognition",
+      "video analytics"
+    ],
+    "regularFee": 10999,
+    "launchFee": 7999,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Python/ML foundations recommended"
+  },
+  {
+    "id": 6,
+    "slug": "generative-ai-using-python",
+    "title": "Generative AI Using Python",
+    "track": "Python-first technical training • Python/ML foundations recommended",
+    "modules": [
+      {
+        "title": "Module 1: Foundations",
+        "topics": "evolution  •  foundation models  •  discriminative vs generative models"
+      },
+      {
+        "title": "Module 2: Python for GenAI",
+        "topics": "HTTP APIs  •  JSON  •  Pydantic  •  environment variables  •  API keys"
+      },
+      {
+        "title": "Module 3: NLP",
+        "topics": "preprocessing  •  tokenization  •  embeddings  •  semantic similarity  •  Hugging Face"
+      },
+      {
+        "title": "Module 4: LLMs",
+        "topics": "transformers  •  GPT, Gemini, Claude and Llama  •  context windows  •  sampling"
+      },
+      {
+        "title": "Module 5: Prompt Engineering",
+        "topics": "zero-shot  •  few-shot  •  roles  •  templates  •  task decomposition  •  structured output  •  evaluation"
+      },
+      {
+        "title": "Module 6: Application Development",
+        "topics": "OpenAI, Google GenAI and Anthropic SDKs  •  Ollama  •  LangChain  •  conversation management"
+      },
+      {
+        "title": "Module 7: Vector Search",
+        "topics": "Sentence Transformers  •  FAISS  •  ChromaDB  •  Pinecone  •  Qdrant"
+      },
+      {
+        "title": "Module 8: RAG",
+        "topics": "PDF ingestion  •  chunking  •  BM25  •  semantic and hybrid search  •  neural reranking  •  RAGAS"
+      },
+      {
+        "title": "Module 9: Fine-tuning",
+        "topics": "datasets  •  supervised fine-tuning  •  PEFT  •  LoRA  •  QLoRA  •  quantization  •  TRL"
+      },
+      {
+        "title": "Module 10: Multimodal AI",
+        "topics": "VLMs  •  image generation  •  speech-to-text  •  text-to-speech  •  video APIs"
+      },
+      {
+        "title": "Module 11: LLMOps",
+        "topics": "LangSmith  •  hallucination checks  •  prompt injection  •  guardrails  •  cost  •  Streamlit and FastAPI"
+      }
+    ],
+    "capstones": [
+      "PDF chatbot",
+      "content generator",
+      "research assistant",
+      "multilingual voice assistant",
+      "document intelligence",
+      "hybrid search and reranking RAG"
+    ],
+    "regularFee": 9999,
+    "launchFee": 7499,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Python/ML foundations recommended"
+  },
+  {
+    "id": 7,
+    "slug": "agentic-ai-using-python",
+    "title": "Agentic AI Using Python",
+    "track": "Python-first technical training • Python/ML foundations recommended",
+    "modules": [
+      {
+        "title": "Module 1: Foundations",
+        "topics": "assistants vs agents  •  autonomy  •  agent types and architecture"
+      },
+      {
+        "title": "Module 2: Python Agents",
+        "topics": "functions as tools  •  APIs  •  Pydantic  •  function calling  •  structured output  •  async"
+      },
+      {
+        "title": "Module 3: Design Patterns",
+        "topics": "ReAct  •  reflection  •  planning  •  routing  •  parallelization  •  evaluator-optimizer  •  human approval"
+      },
+      {
+        "title": "Module 4: Frameworks",
+        "topics": "LangChain  •  LangGraph  •  CrewAI  •  OpenAI Agents SDK  •  Google ADK  •  Microsoft Agent Framework"
+      },
+      {
+        "title": "Module 5: Memory",
+        "topics": "short and long-term memory  •  state  •  databases  •  vector memory"
+      },
+      {
+        "title": "Module 6: Agentic RAG",
+        "topics": "query routing  •  retrieval tools  •  corrective RAG  •  multi-source retrieval"
+      },
+      {
+        "title": "Module 7: Multi-Agent Systems",
+        "topics": "supervisor-worker  •  hierarchy  •  delegation  •  sequential and parallel workflows"
+      },
+      {
+        "title": "Module 8: MCP and A2A",
+        "topics": "clients and servers  •  tools and resources  •  FastMCP  •  permissions  •  interoperability"
+      },
+      {
+        "title": "Module 9: Automation",
+        "topics": "email  •  calendar  •  documents  •  databases  •  APIs  •  n8n integration"
+      },
+      {
+        "title": "Module 10: AgentOps",
+        "topics": "task completion  •  tool accuracy  •  LangSmith  •  guardrails  •  FastAPI  •  Docker"
+      }
+    ],
+    "capstones": [
+      "Research assistant",
+      "travel planner",
+      "recruitment assistant",
+      "multi-agent support",
+      "hospital discharge coordination",
+      "coding assistant",
+      "enterprise automation"
+    ],
+    "regularFee": 11999,
+    "launchFee": 8999,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Python/ML foundations recommended"
+  },
+  {
+    "id": 8,
+    "slug": "ai-tools-for-productivity",
+    "title": "AI Tools for Productivity",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: AI Essentials",
+        "topics": "ChatGPT  •  Gemini  •  Claude  •  Copilot  •  tool selection and limitations"
+      },
+      {
+        "title": "Module 2: Prompt Engineering",
+        "topics": "roles  •  context  •  examples  •  reusable templates  •  verification"
+      },
+      {
+        "title": "Module 3: Documents and Email",
+        "topics": "Word Copilot  •  Google Docs Gemini  •  PDF summaries  •  email drafting  •  reports"
+      },
+      {
+        "title": "Module 4: Presentations and Design",
+        "topics": "Gamma  •  Canva  •  PowerPoint Copilot  •  images and infographics"
+      },
+      {
+        "title": "Module 5: Spreadsheets",
+        "topics": "Excel Copilot  •  Google Sheets Gemini  •  formulas  •  charts  •  AI data analysis"
+      },
+      {
+        "title": "Module 6: Research",
+        "topics": "NotebookLM  •  Perplexity  •  source checking  •  research summaries"
+      },
+      {
+        "title": "Module 7: Meetings and Content",
+        "topics": "Teams or Meet AI features  •  transcription  •  action items  •  social posts  •  video and voice tools"
+      },
+      {
+        "title": "Module 8: No-Code Automation",
+        "topics": "Zapier  •  Make  •  Power Automate  •  approval steps  •  optional instructor demo of Python file automation"
+      }
+    ],
+    "capstones": [
+      "Automated weekly report",
+      "AI presentation",
+      "meeting-to-action workflow",
+      "personal productivity assistant"
+    ],
+    "regularFee": 2999,
+    "launchFee": 1999,
+    "category": "AI Tools",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 9,
+    "slug": "ai-for-non-it-professionals",
+    "title": "AI for Non-IT Professionals",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: AI Literacy",
+        "topics": "AI vs ML vs DL  •  GenAI and agents  •  everyday applications  •  limitations"
+      },
+      {
+        "title": "Module 2: Everyday AI Tools",
+        "topics": "ChatGPT  •  Gemini  •  Claude  •  Copilot  •  Perplexity"
+      },
+      {
+        "title": "Module 3: Prompting",
+        "topics": "context  •  roles  •  examples  •  iterative refinement  •  prompt library"
+      },
+      {
+        "title": "Module 4: Office Work",
+        "topics": "emails  •  documents  •  slides  •  spreadsheets  •  PDF analysis"
+      },
+      {
+        "title": "Module 5: Communication",
+        "topics": "translation  •  grammar  •  public speaking  •  interview practice"
+      },
+      {
+        "title": "Module 6: Career Development",
+        "topics": "resume  •  LinkedIn  •  skill gaps  •  learning plans  •  portfolio"
+      },
+      {
+        "title": "Module 7: No-Code Assistants",
+        "topics": "custom GPTs or Gems  •  chatbot builders  •  Make and Zapier  •  optional AI-assisted Python demonstration"
+      },
+      {
+        "title": "Module 8: Responsible AI",
+        "topics": "privacy  •  copyright  •  misinformation  •  verification  •  safe sharing"
+      }
+    ],
+    "capstones": [
+      "Personal AI assistant",
+      "professional portfolio",
+      "office workflow",
+      "no-code FAQ chatbot"
+    ],
+    "regularFee": 3999,
+    "launchFee": 2999,
+    "category": "AI for Business",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 10,
+    "slug": "ai-for-sales",
+    "title": "AI for Sales",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: Sales AI",
+        "topics": "funnel  •  acquisition  •  predictive vs generative AI  •  use cases"
+      },
+      {
+        "title": "Module 2: Market Research",
+        "topics": "ChatGPT  •  Perplexity  •  competitor research  •  ICP  •  buyer personas"
+      },
+      {
+        "title": "Module 3: Lead Generation",
+        "topics": "Apollo.io  •  LinkedIn Sales Navigator  •  lead enrichment  •  qualification  •  consent"
+      },
+      {
+        "title": "Module 4: Sales Communication",
+        "topics": "personalized outreach  •  proposals  •  scripts  •  objections  •  follow-ups"
+      },
+      {
+        "title": "Module 5: CRM AI",
+        "topics": "HubSpot AI  •  Salesforce AI  •  pipeline summaries  •  customer records"
+      },
+      {
+        "title": "Module 6: Sales Analytics",
+        "topics": "Excel Copilot  •  Power BI  •  conversion analysis  •  forecasting  •  churn insights"
+      },
+      {
+        "title": "Module 7: Customer Engagement",
+        "topics": "chatbot builders  •  sentiment analysis  •  retention  •  product recommendations"
+      },
+      {
+        "title": "Module 8: No-Code Sales Agents",
+        "topics": "Make  •  Zapier  •  CRM workflows  •  scheduling  •  human approval"
+      },
+      {
+        "title": "Module 9: Ethics",
+        "topics": "privacy  •  consent  •  spam prevention  •  verification  •  optional Python demonstration for bulk data cleanup"
+      }
+    ],
+    "capstones": [
+      "Lead qualification workflow",
+      "sales proposal kit",
+      "CRM dashboard",
+      "approved follow-up automation",
+      "Industry case studies",
+      "B2B prospecting  •  subscription retention  •  e-commerce sales automation"
+    ],
+    "regularFee": 4999,
+    "launchFee": 3499,
+    "category": "AI for Business",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 11,
+    "slug": "ai-for-government-exam-preparation",
+    "title": "AI for Government Exam Preparation",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: AI Study Tools",
+        "topics": "ChatGPT  •  Gemini  •  NotebookLM  •  Perplexity  •  UPSC, SSC, banking, railway and State PSC use cases"
+      },
+      {
+        "title": "Module 2: Study Planning",
+        "topics": "syllabus mapping  •  timetable  •  weak topics  •  progress tracking using Sheets"
+      },
+      {
+        "title": "Module 3: Current Affairs",
+        "topics": "news summaries  •  government schemes  •  PIB and official sources  •  date and fact verification"
+      },
+      {
+        "title": "Module 4: Subject Preparation",
+        "topics": "history  •  geography  •  polity  •  economics  •  science  •  environment  •  concept explanations"
+      },
+      {
+        "title": "Module 5: Aptitude and Reasoning",
+        "topics": "worked examples  •  numerical ability  •  logical reasoning  •  data interpretation  •  answer checks"
+      },
+      {
+        "title": "Module 6: Language and Writing",
+        "topics": "Hindi and English  •  essays  •  descriptive answers  •  grammar  •  feedback"
+      },
+      {
+        "title": "Module 7: Mock Tests and Revision",
+        "topics": "MCQs  •  previous-year papers  •  flashcards  •  spaced repetition  •  performance tracking"
+      },
+      {
+        "title": "Module 8: Personal AI Tutor",
+        "topics": "NotebookLM source collections  •  custom study assistant  •  mock interviews  •  exam integrity"
+      }
+    ],
+    "capstones": [
+      "Current affairs notebook",
+      "personalized revision plan",
+      "AI mock test",
+      "source-grounded study assistant",
+      "Industry case studies",
+      "UPSC answer writing  •  SSC aptitude practice  •  previous-year question revision"
+    ],
+    "regularFee": 1999,
+    "launchFee": 1499,
+    "category": "AI for Exams",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 12,
+    "slug": "ai-for-medical-and-healthcare-professionals",
+    "title": "AI for Medical and Healthcare Professionals",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: Healthcare AI Literacy",
+        "topics": "clinical and administrative applications  •  data types  •  benefits and limitations"
+      },
+      {
+        "title": "Module 2: Medical Documentation",
+        "topics": "approved transcription tools  •  note summaries  •  discharge drafts  •  terminology extraction  •  clinician review"
+      },
+      {
+        "title": "Module 3: Medical Research",
+        "topics": "PubMed  •  Elicit  •  Consensus  •  NotebookLM  •  literature screening  •  citation verification"
+      },
+      {
+        "title": "Module 4: Clinical Decision Support",
+        "topics": "evidence retrieval  •  risk prediction concepts  •  sensitivity and specificity  •  validation  •  human oversight"
+      },
+      {
+        "title": "Module 5: Medical Imaging",
+        "topics": "AI-assisted radiology concepts  •  public demonstration datasets  •  classification and segmentation  •  optional instructor-led Python demo"
+      },
+      {
+        "title": "Module 6: Healthcare Analytics",
+        "topics": "Excel and Power BI  •  hospital KPIs  •  resource utilization  •  de-identified data"
+      },
+      {
+        "title": "Module 7: Generative AI",
+        "topics": "medical LLM concepts  •  source-grounded knowledge assistants  •  patient education drafts"
+      },
+      {
+        "title": "Module 8: No-Code Workflows",
+        "topics": "appointment scheduling  •  administrative automation  •  follow-up and discharge coordination with approval"
+      },
+      {
+        "title": "Module 9: Privacy and Ethics",
+        "topics": "confidentiality  •  anonymization  •  HIPAA awareness  •  Indian data protection  •  bias  •  clinical accountability"
+      }
+    ],
+    "capstones": [
+      "Medical literature evidence brief",
+      "hospital KPI dashboard",
+      "patient education material",
+      "appointment or discharge workflow prototype",
+      "Industry case studies"
+    ],
+    "regularFee": 7999,
+    "launchFee": 5999,
+    "category": "AI for Healthcare",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 13,
+    "slug": "ai-for-finance",
+    "title": "AI for Finance",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: Finance AI",
+        "topics": "banking  •  FinTech  •  investment research  •  automation  •  limitations"
+      },
+      {
+        "title": "Module 2: Financial Analysis",
+        "topics": "Excel Copilot  •  Google Sheets  •  financial statements  •  ratios  •  cash flow  •  dashboards"
+      },
+      {
+        "title": "Module 3: Forecasting",
+        "topics": "spreadsheet forecasts  •  revenue and expenses  •  scenarios  •  uncertainty and validation"
+      },
+      {
+        "title": "Module 4: Banking and Risk",
+        "topics": "credit scoring concepts  •  loan default  •  fraud and anomaly detection  •  explainability"
+      },
+      {
+        "title": "Module 5: Investment Research",
+        "topics": "annual reports  •  market news  •  portfolio risk and return  •  source verification"
+      },
+      {
+        "title": "Module 6: Trading Concepts",
+        "topics": "indicators  •  paper trading  •  backtesting limitations  •  optional instructor-led Python demo"
+      },
+      {
+        "title": "Module 7: Generative AI",
+        "topics": "ChatGPT  •  Claude  •  NotebookLM  •  financial document summaries  •  earnings call analysis"
+      },
+      {
+        "title": "Module 8: No-Code Finance Automation",
+        "topics": "invoice extraction  •  expense tracking  •  Make and Power Automate  •  approval workflows"
+      },
+      {
+        "title": "Module 9: Compliance",
+        "topics": "RBI and SEBI awareness  •  data privacy  •  audit trails  •  model risk  •  responsible AI"
+      }
+    ],
+    "capstones": [
+      "Financial statement analysis report",
+      "expense dashboard",
+      "invoice workflow",
+      "investment research brief",
+      "forecasting workbook",
+      "Industry case studies",
+      "Banking fraud detection  •  credit risk  •  insurance claims  •  investment research"
+    ],
+    "regularFee": 7999,
+    "launchFee": 5999,
+    "category": "AI for Business",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 14,
+    "slug": "ai-for-management",
+    "title": "AI for Management",
+    "track": "AI tools and no-code workflows • No programming prerequisite",
+    "modules": [
+      {
+        "title": "Module 1: AI for Leaders",
+        "topics": "business opportunities  •  adoption  •  readiness assessment  •  AI limitations"
+      },
+      {
+        "title": "Module 2: Strategy",
+        "topics": "ChatGPT  •  Claude  •  SWOT  •  PESTLE  •  competitor intelligence  •  scenario planning"
+      },
+      {
+        "title": "Module 3: HR",
+        "topics": "job descriptions  •  onboarding  •  feedback analysis  •  workforce planning  •  fairness and human review"
+      },
+      {
+        "title": "Module 4: Marketing",
+        "topics": "Canva  •  AI content  •  market research  •  segmentation  •  campaign analysis"
+      },
+      {
+        "title": "Module 5: Operations",
+        "topics": "demand forecasting concepts  •  inventory  •  supply chain  •  quality  •  process optimization"
+      },
+      {
+        "title": "Module 6: Project Management",
+        "topics": "Notion AI  •  Microsoft Copilot  •  project plans  •  task allocation  •  risk registers  •  status reports"
+      },
+      {
+        "title": "Module 7: Business Intelligence",
+        "topics": "Excel Copilot  •  Power BI  •  KPIs  •  dashboards  •  executive insights"
+      },
+      {
+        "title": "Module 8: No-Code Enterprise Agents",
+        "topics": "Copilot Studio  •  Make  •  Zapier  •  HR and operations assistants  •  approval workflows"
+      },
+      {
+        "title": "Module 9: Governance",
+        "topics": "build vs buy  •  ROI  •  budgeting  •  change management  •  privacy  •  AI implementation roadmap"
+      }
+    ],
+    "capstones": [
+      "Executive dashboard",
+      "AI adoption proposal",
+      "project reporting workflow",
+      "employee feedback analysis",
+      "market research brief",
+      "Industry case studies"
+    ],
+    "regularFee": 4999,
+    "launchFee": 3499,
+    "category": "AI for Business",
+    "level": "No-code",
+    "summary": "AI tools and no-code workflows • No programming prerequisite"
+  },
+  {
+    "id": 15,
+    "slug": "ai-for-cybersecurity-using-python",
+    "title": "AI for Cybersecurity Using Python",
+    "track": "Python-first technical training • Python/ML foundations recommended",
+    "modules": [
+      {
+        "title": "Module 1: Security Fundamentals",
+        "topics": "CIA triad  •  threats  •  vulnerabilities  •  authentication  •  best practices"
+      },
+      {
+        "title": "Module 2: Python for Security",
+        "topics": "OS and Sys  •  regex  •  files  •  Requests  •  sockets  •  Hashlib  •  Cryptography"
+      },
+      {
+        "title": "Module 3: Networking",
+        "topics": "TCP/IP  •  DNS  •  HTTP  •  Linux  •  Scapy  •  Wireshark  •  PyShark"
+      },
+      {
+        "title": "Module 4: Authorized Testing",
+        "topics": "vulnerability assessment  •  OWASP Top 10  •  Nmap  •  Burp Suite  •  defensive checks  •  isolated labs"
+      },
+      {
+        "title": "Module 5: Security Analytics",
+        "topics": "log processing  •  Pandas  •  traffic visualization  •  threat classification  •  dashboards"
+      },
+      {
+        "title": "Module 6: Machine Learning",
+        "topics": "intrusion detection  •  phishing  •  spam  •  Isolation Forest  •  malware feature classification"
+      },
+      {
+        "title": "Module 7: Deep Learning",
+        "topics": "threat classification  •  LSTM log analysis  •  autoencoder anomalies  •  malicious URL classification"
+      },
+      {
+        "title": "Module 8: Generative AI",
+        "topics": "threat intelligence  •  security reports  •  vulnerability summaries  •  security RAG  •  secure code review"
+      },
+      {
+        "title": "Module 9: LLM Security",
+        "topics": "prompt injection  •  data poisoning  •  adversarial ML  •  disclosure risks  •  OWASP LLM risks  •  guardrails"
+      },
+      {
+        "title": "Module 10: Agentic SOC",
+        "topics": "SIEM and SOAR  •  alert triage  •  incident response  •  threat intelligence  •  human-approved remediation"
+      },
+      {
+        "title": "Module 11: Cloud Security",
+        "topics": "IAM  •  API security  •  encryption  •  secrets  •  Zero Trust  •  governance"
+      }
+    ],
+    "capstones": [
+      "Phishing detection",
+      "network intrusion detection",
+      "log dashboard",
+      "threat intelligence assistant",
+      "LLM security evaluation",
+      "SOC assistant",
+      "Industry case studies",
+      "Banking security  •  enterprise threat detection  •  SOC automation  •  GenAI security"
+    ],
+    "regularFee": 9999,
+    "launchFee": 7499,
+    "category": "Technical AI",
+    "level": "Beginner to Advanced",
+    "summary": "Python-first technical training • Python/ML foundations recommended"
+  }
+]
